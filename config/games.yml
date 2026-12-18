@@ -22,16 +22,21 @@
   url: "https://singwithgame.github.io/one_night_werewolf"
   guideUrl: "/docs/onuw_character"
 
-- title: "Ready Set Bet"
-  players: "2~9인"
-  url: "https://singwithgame.github.io/rsbkr/"
-  guideUrl: "/docs/ready-set-bet"
-  companionAppUrl: "https://nomadgames.co.uk/readysetbet"
+- title: "Feed the Kraken"
+  players: "5~11인"
+  url: "https://singwithgame.github.io/feedthekraken"
+  guideUrl: "/docs/feed-the-kraken"
 
 - title: "Dalmuti"
   players: "4~8인"
   url: "https://singwithgame.github.io/dalmuti"
   guideUrl: "/docs/the-great-dalmuti"
+
+- title: "Ready Set Bet"
+  players: "2~9인"
+  url: "https://singwithgame.github.io/rsbkr/"
+  guideUrl: "/docs/ready-set-bet"
+  companionAppUrl: "https://nomadgames.co.uk/readysetbet"
 
 - title: "Tichu"
   players: "4인 전용"

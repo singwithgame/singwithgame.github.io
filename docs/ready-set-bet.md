@@ -1,6 +1,6 @@
 ---
 title: Ready Set Bet 플레이 가이드
-sidebar_position: 4
+sidebar_position: 6
 ---
 
 # 🏇 레디 셋 벳 (Ready Set Bet) 플레이 가이드
