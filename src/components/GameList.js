@@ -9,9 +9,9 @@ export default function GameList() {
   return (
     <div className="container" style={{ paddingBottom: '5rem' }}>
       <div className="row">
-        {games.map((game, idx) => (
+        {games.map((game) => (
           <GameCard 
-            key={idx} 
+            key={game.title} 
             {...game}
           />
         ))}

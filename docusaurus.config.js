@@ -1,5 +1,5 @@
-const fs = require("fs");
-const yaml = require("js-yaml");
+import fs from 'fs';
+import yaml from 'js-yaml';
 // @ts-check
 // `@type` JSDoc annotations allow editor autocompletion and type checking
 // (when paired with `@ts-check`).
