@@ -1,7 +1,7 @@
 import React from 'react';
 import Link from '@docusaurus/Link';
 
-export default function GameCard({ title, url, guideUrl, companionAppUrl, logUrl, players }) {
+export default function GameCard({ title, url, guideUrl, practiceUrl, companionAppUrl, logUrl, players }) {
   return (
     <div className="responsive-col game-card-wrapper">
       <div className="card game-card">
@@ -22,11 +22,16 @@ export default function GameCard({ title, url, guideUrl, companionAppUrl, logUrl
           )}
         </div>
         
-        {(guideUrl || companionAppUrl || logUrl) && (
+        {(guideUrl || practiceUrl || companionAppUrl || logUrl) && (
           <div className="card__footer game-card__footer">
             {guideUrl && (
               <Link to={guideUrl} className="button button--secondary button--sm sublink-btn game-card__sublink-btn">
                 <span role="img" aria-label="Guide">📖</span> 가이드
+              </Link>
+            )}
+            {practiceUrl && (
+              <Link to={practiceUrl} className="button button--secondary button--sm sublink-btn game-card__sublink-btn">
+                <span role="img" aria-label="Practice">🤖</span> AI 연습 모드
               </Link>
             )}
             {companionAppUrl && (
