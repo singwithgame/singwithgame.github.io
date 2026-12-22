@@ -35,6 +35,7 @@
 ```yaml
 - title: "새로운 보드게임"
   players: "3~5인"                       # 가용 인원 수 (옵션)
+  aliases: ["한글명", "줄임말", "장르"]   # 첫 화면 검색용 유의어 목록 (옵션)
   url: "https://singwithgame.github.io/new_game"  # 도우미 앱 외부 링크 (옵션)
   guideUrl: "/docs/newgame/intro"               # 내부 가이드 링크 (옵션)
   practiceUrl: "https://..."                    # AI 연습 모드 링크 (옵션)

@@ -1,5 +1,6 @@
 # 홈페이지에 표시될 게임 카드 목록입니다.
 # players: 가용 인원 수 (옵션, 예: "5~20인")
+# aliases: 검색용 유의어/줄임말 목록 (옵션, 한글명·초성·장르 등)
 # url: 외부 링크 (옵션)
 # guideUrl: 내부 가이드 링크 (옵션)
 # practiceUrl: AI 연습 모드 링크 (옵션)
@@ -8,39 +9,46 @@
 
 - title: "Blood on the Clocktower"
   players: "5~20인"
+  aliases: ["시계탑", "시계탑에 흐른 피", "블러드 온 더 클락타워", "블온클", "botc", "clocktower", "마피아", "추리"]
   url: "https://singwithgame.github.io/botc"
   guideUrl: "/docs/botc/intro"
   logUrl: "/botc-logs"
 
 - title: "Avalon"
   players: "5~10인"
+  aliases: ["아발론", "레지스탕스 아발론", "레지스탕스", "멀린", "마피아", "추리"]
   url: "https://singwithgame.github.io/avalon_new"
   guideUrl: "/docs/avalon"
   logUrl: "/avalon-logs"
 
 - title: "One Night Ultimate Werewolf"
   players: "3~10인"
+  aliases: ["한밤의 늑대인간", "한밤늑", "한밤", "늑대인간", "원나잇", "원나잇 얼티밋 웨어울프", "onuw", "werewolf", "마피아", "추리"]
   url: "https://singwithgame.github.io/one_night_werewolf"
   guideUrl: "/docs/onuw_character"
 
 - title: "Feed the Kraken"
   players: "5~11인"
+  aliases: ["피드 더 크라켄", "피드더크라켄", "피더크", "크라켄", "ftk", "해적", "항해", "마피아", "추리"]
   url: "https://singwithgame.github.io/feedthekraken"
   guideUrl: "/docs/feed-the-kraken"
 
 - title: "Dalmuti"
   players: "4~8인"
+  aliases: ["달무티", "위대한 달무티", "그레이트 달무티", "the great dalmuti", "카드", "계급"]
   url: "https://singwithgame.github.io/dalmuti"
   guideUrl: "/docs/the-great-dalmuti"
 
 - title: "Ready Set Bet"
   players: "2~9인"
+  aliases: ["레디 셋 벳", "레디셋벳", "레셋벳", "rsb", "경마", "베팅", "파티"]
   url: "https://singwithgame.github.io/rsbkr/"
   guideUrl: "/docs/ready-set-bet"
   companionAppUrl: "https://nomadgames.co.uk/readysetbet"
 
 - title: "Tichu"
   players: "4인 전용"
+  aliases: ["티츄", "티추", "티츄비", "tichu.be", "티츄 트레이닝", "ai 연습", "카드", "트릭테이킹"]
   url: "https://tichu.be"
   guideUrl: "/docs/tichu/tichu_guide"
   practiceUrl: "https://singwithgame.github.io/tichu/"

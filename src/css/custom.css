@@ -195,7 +195,8 @@ h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
   align-items: center;
   text-align: center;
-  margin: 4rem 0 2rem 0;
+  margin: 1.5rem 0 2rem 0;
+  padding: 1.5rem 0 2.5rem 0;
 }
 .hero-image {
   max-width: 540px;
@@ -204,11 +205,164 @@ h1, h2, h3, h4, h5, h6 {
   box-shadow: 0 8px 24px rgba(18, 18, 18, 0.8);
 }
 
+/* Home Game Search */
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.game-search-section {
+  display: block;
+  max-width: 560px;
+  width: 100%;
+  margin: 2rem auto 0 auto;
+  padding: 0 1rem;
+}
+
+.game-search__form {
+  width: 100%;
+}
+
+.game-search__box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  background-color: var(--ifm-card-background-color);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.game-search__box:focus-within {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 2px rgba(245, 78, 0, 0.2);
+}
+
+.game-search__icon {
+  position: absolute;
+  inset-inline-start: 14px;
+  width: 20px;
+  height: 20px;
+  color: var(--ifm-color-emphasis-600);
+  pointer-events: none;
+}
+
+.game-search__input {
+  width: 100%;
+  font: inherit;
+  font-size: max(1rem, 1em);
+  line-height: 1.4;
+  min-height: 48px;
+  padding: 0.75rem 3rem 0.75rem 2.75rem;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  box-sizing: border-box;
+  appearance: none;
+}
+
+.game-search__input::placeholder {
+  color: var(--ifm-color-emphasis-600);
+  opacity: 1;
+}
+
+.game-search__input::-webkit-search-cancel-button,
+.game-search__input::-webkit-search-decoration {
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.game-search__input:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.game-search__clear {
+  position: absolute;
+  inset-inline-end: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 40px;
+  min-height: 40px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--ifm-color-emphasis-600);
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.game-search__clear:hover {
+  background-color: var(--ifm-color-emphasis-200);
+  color: var(--ifm-font-color-base);
+}
+
+.game-search__clear:focus-visible {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.game-search__results-header {
+  margin-top: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.game-search__summary {
+  margin: 0;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.game-search__empty {
+  text-align: center;
+  padding: 2.5rem 1rem 5rem 1rem;
+}
+
+.game-search__empty-hint {
+  margin-bottom: 1.25rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+@media (pointer: coarse) {
+  .game-search__input {
+    min-height: 52px;
+  }
+  .game-search__clear {
+    min-width: 48px;
+    min-height: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .play-btn,
+  .sublink-btn,
+  .game-search__box,
+  .game-search__clear {
+    transition: none;
+  }
+}
+
 /* Mobile adjustments for Hero section */
 @media screen and (max-width: 768px) {
+  .game-search-section {
+    margin: 1.25rem auto 0 auto;
+  }
   .hero-wrapper {
-    padding: 2rem 1rem;
-    margin: 2rem 0 1rem 0;
+    padding: 1rem 1rem 1.5rem 1rem;
+    margin: 0.75rem 0 1rem 0;
   }
   .hero__title {
     font-size: 2rem;
